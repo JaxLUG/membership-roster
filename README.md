@@ -1,4 +1,4 @@
-# Official Membership Roster for the JaxLUG
+# Official Membership Roster for the JaxLUG™
 
 This repository will be the future home of the Jacksonville, Florida Linux
 Users Group Membership Roster. The official list of members will be maintained
@@ -21,7 +21,7 @@ This is all TBD.
 
 ## Rationale
 
-Presently, the Jacksonville Linux Users Group (JaxLUG) does not have an official
+Presently, the Jacksonville Linux Users Group™ (JaxLUG™) does not have an official
 member roster, or even unofficial. Anyone can claim to be a JaxLUG member,
 without any means of verification or proof. Is being on Meetup.com sufficient? Is being on Discord,
 or the mailing list sufficient? When on Discord under an alias or even Mailing
@@ -34,3 +34,6 @@ of members.
 Once implemented, this will not only be for legal compliance, but verification
 if someone says they are a member, anyone in the general public can easily
 verify without any burden on the group.
+
+Jacksonville Linux Users Group, Inc.</br>
+A Florida Non-Profit Corporation 501(c)(3)
